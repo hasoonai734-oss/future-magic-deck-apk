@@ -1,6 +1,6 @@
 # Future Magic Deck: APK downloads
 
-Official APK downloads of **Future Magic Deck** by Hussain Ali: Steam and Windows PC games on Android, for everyone (blind, low-vision and sighted), with full screen-reader support (TalkBack, Jieshuo).
+Official APK downloads of **Future Magic Deck** by Hussain Ali: play Steam and Windows PC games on Android.
 
 - Latest stable release: [Future Magic Deck 0.1](https://github.com/hasoonai734-oss/future-magic-deck-apk/releases/tag/v0.1)
 - Source code: https://github.com/hasoonai734-oss/future-magic-deck-source
